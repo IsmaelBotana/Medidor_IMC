@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Índice de Masa Corporal (IMC)</h1>
+    </header>
+    <main>
+        <form id="formulario">
+            <label for="fname">Peso (en Kg):</label><br>
+            <input type="text" id="peso_from" name="peso_from"><br>
+            <label for="lname">Altura (en metros):</label><br>
+            <input type="text" id="altura_from" name="altura_from"><br><br>
+            <input type="button" id="botonmostrar" value="Mostrar IMC" onclick="mostrarResultado()">
+            <div class="style_error" id="form_error"></div>
+            <div class="style_success" id="form_success"></div>
+        </form>
+
+    </main>
+    <footer>
+        <p>Autor: Ismael Botana</p>
+    </footer>
+    
+</body>
+</html>
